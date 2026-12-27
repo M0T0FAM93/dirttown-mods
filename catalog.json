@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rp_precast",
+    "title": "Beams, Slabs & Ramp",
+    "description": "Build a bridge one piece at a time. Set your beams, lay the slabs and tie in the approach.",
+    "info": "8 pieces   /   6 to 12 m beams",
+    "kind": "native",
+    "version": "2.0.0",
+    "beta": false,
+    "workshop": "3864476362",
+    "warning": "",
+    "sha256": "bc37c65476c868f5664445b3eb736e4111ec81a1c5571324862f2be57ae21233"
+  },
+  {
+    "id": "rp_crossings",
+    "title": "Pipes & Bridge Decks",
+    "description": "Pick your pipe diameter and span the creek with a dirt or gravel deck.",
+    "info": "32 pieces   /   8 deck sizes",
+    "kind": "native",
+    "version": "2.0.0",
+    "beta": false,
+    "workshop": "3864476681",
+    "warning": "Optional pipe alignment needs extended Luau. Only enable it for trusted scripts.",
+    "sha256": "fcfb52c62f442dab7b635244ffd98ceadd33e9a4cbd794bd2ea2b28485d3d13b"
+  },
+  {
+    "id": "parked_100",
+    "title": "Attachment Limit Increaser",
+    "description": "Keep more tools on site. Changes the parked_each setting from 2 to 100.",
+    "info": "Mod Loader   /   Windows x64",
+    "kind": "loader",
+    "version": "1.0.0",
+    "beta": false,
+    "workshop": "",
+    "warning": "Leaving lots of attachments on site can tank your FPS. Send back extras before removing this patch.",
+    "sha256": "96b94d2d4f4229278d475bc90178da3cfe7e1560fb84879a238bbc39801ed449"
+  }
+]
